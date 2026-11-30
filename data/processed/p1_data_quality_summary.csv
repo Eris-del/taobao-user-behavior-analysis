@@ -1,0 +1,2 @@
+rows,users,items,categories,min_date,max_date,pv_events,fav_events,cart_events,buy_events,p50_events_per_user,p90_events_per_user,p99_events_per_user,max_events_per_user,exact_duplicate_rows,buy_user_item_pairs,buy_after_pv_pairs,buy_after_pv_without_interest,buy_without_pv,buy_without_pv_rate
+100095231,987991,4161138,9437,2017-11-25,2017-12-03,89660688,2888258,5530446,2015839,75.0,218.0,408.0,848,49,1926027,992872,898840,619788,0.321796
